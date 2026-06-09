@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio premium de Hiori Urbano | Desarrollador Frontend & Especialista en Infraestructura Web. Ecosistemas digitales bilingües de alta conversión.">
+    <meta name="author" content="Hiori Urbano">
+    <title>Hiori Urbano | Desarrollador Frontend & Especialista en Infraestructura Web</title>
+    <link rel="shortcut icon" href="imagenes/segundo-logo.png" type="image/x-icon">
+    
+    <!-- Hilos CSS y Diseño -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Líneas Editoriales de Fondo Estilo Fear Of God -->
+    <div class="editorial-lines">
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+
+    <!-- NAVEGACIÓN FLOTANTE -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                HIORI<span>.</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#stack">Stack</a></li>
+                    <li><a href="#soluciones">Soluciones</a></li>
+                    <li><a href="#tarifas">Tarifas</a></li>
+                </ul>
+            </nav>
+            <button class="nav-cta btn-open-modal" id="navStartPlanBtn">[ Iniciar Plan ]</button>
+        </div>
+    </header>
+
+    <main>
+        
+        <!-- HERO SECTION -->
+        <section class="hero" id="inicio">
+            <!-- Left: Text Content -->
+            <div class="hero-left">
+                <!-- Personal Brand / Name -->
+                <div class="hero-brand hero-anim" style="animation-delay: 0s">
+                    <span class="hero-brand-line"></span>
+                    <span class="hero-brand-name">HIORI URBANO</span>
+                </div>
+
+                <!-- Main Headline -->
+                <h1 class="hero-headline hero-anim" id="mainHeroTitle" style="animation-delay: 0.12s">
+                    <span>Diseño que</span>
+                    <span>convierte.</span>
+                    <span class="hero-headline-accent">Código que funciona.</span>
+                </h1>
+
+                <!-- Supporting Description -->
+                <p class="hero-subtitle hero-anim" style="animation-delay: 0.24s">
+                    Desarrollo Frontend, Diseño UI/UX e Infraestructura Web especializado en traducir la identidad de marcas en ecosistemas digitales bilingües, rápidos y orientados a la conversión.
+                </p>
+
+                <!-- CTAs -->
+                <div class="btn-container hero-anim" style="animation-delay: 0.36s">
+                    <a href="#proyectos" class="btn-primary" id="viewProjectsBtn">[ Ver Casos de Éxito ]</a>
+                    <button class="btn-secondary-hero btn-open-modal">[ Iniciar Mi Plan ]</button>
+                </div>
+
+                <!-- Micro-credibility strip -->
+                <div class="hero-stats hero-anim" style="animation-delay: 0.48s">
+                    <div class="hero-stat">
+                        <strong>3+</strong>
+                        <span>Ecosistemas digitales lanzados</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat">
+                        <strong>Bilingüe</strong>
+                        <span>ES / EN en todos los proyectos</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat">
+                        <strong>Full-Stack</strong>
+                        <span>Frontend + Infraestructura + CMS</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Visual Mockup -->
+            <div class="hero-right hero-anim" style="animation-delay: 0.2s" aria-hidden="true">
+                <!-- Main browser window -->
+                <div class="mockup-browser mockup-main">
+                    <div class="mockup-bar">
+                        <span class="mockup-dot"></span>
+                        <span class="mockup-dot"></span>
+                        <span class="mockup-dot"></span>
+                        <div class="mockup-url">injoeagency.com</div>
+                    </div>
+                    <div class="mockup-screen">
+                        <img src="assets/injoe_suite.png" alt="Proyecto: Ecosistema Corporativo" class="mockup-img">
+                    </div>
+                </div>
+
+                <!-- Floating accent card: stats -->
+                <div class="mockup-float-card mockup-card-metric">
+                    <div class="mfc-label">Velocidad de Carga</div>
+                    <div class="mfc-value">0.8<span>s</span></div>
+                    <div class="mfc-bar">
+                        <div class="mfc-bar-fill"></div>
+                    </div>
+                </div>
+
+                <!-- Floating accent card: stack -->
+                <div class="mockup-float-card mockup-card-stack">
+                    <div class="mfc-label">Stack</div>
+                    <div class="mfc-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROYECTOS REALIZADOS -->
+        <section class="projects-section" id="proyectos">
+
+            <div class="section-header reveal">
+                <div>
+                    <span class="section-number">01 / PROYECTOS</span>
+                    <h2 class="section-title">PROYECTOS REALIZADOS</h2>
+                </div>
+                <div class="section-tagline">
+                    Sitios web reales desarrollados dentro del ecosistema Injoe. Haz clic en un proyecto para explorar la vista previa.
+                </div>
+            </div>
+
+            <!-- ── DESKTOP: Explorer layout ─────────────────────── -->
+            <div class="proj-explorer reveal">
+
+                <!-- Left: Project list -->
+                <nav class="proj-list" aria-label="Lista de proyectos">
+                    <button class="proj-list-item active" data-index="0"
+                            aria-label="Ver Injoe Agencia">
+                        <span class="pli-num">01</span>
+                        <div class="pli-text">
+                            <strong>Injoe Agencia</strong>
+                            <span>Marketing &amp; Advertising Agency</span>
+                        </div>
+                        <span class="pli-arrow">→</span>
+                    </button>
+                    <button class="proj-list-item" data-index="1"
+                            aria-label="Ver Injoe Dental">
+                        <span class="pli-num">02</span>
+                        <div class="pli-text">
+                            <strong>Injoe Dental</strong>
+                            <span>Dental Services Website</span>
+                        </div>
+                        <span class="pli-arrow">→</span>
+                    </button>
+                    <button class="proj-list-item" data-index="2"
+                            aria-label="Ver Injoe Fundación">
+                        <span class="pli-num">03</span>
+                        <div class="pli-text">
+                            <strong>Injoe Fundación</strong>
+                            <span>Social Impact Foundation</span>
+                        </div>
+                        <span class="pli-arrow">→</span>
+                    </button>
+                    <button class="proj-list-item" data-index="3"
+                            aria-label="Ver Injoe Studio">
+                        <span class="pli-num">04</span>
+                        <div class="pli-text">
+                            <strong>Injoe Studio</strong>
+                            <span>Creative Studio Website</span>
+                        </div>
+                        <span class="pli-arrow">→</span>
+                    </button>
+                    <button class="proj-list-item" data-index="4"
+                            aria-label="Ver Injoe Store">
+                        <span class="pli-num">05</span>
+                        <div class="pli-text">
+                            <strong>Injoe Store</strong>
+                            <span>E-Commerce Experience</span>
+                        </div>
+                        <span class="pli-arrow">→</span>
+                    </button>
+                </nav>
+
+                <!-- Right: Preview panel -->
+                <div class="proj-preview-panel">
+                    <!-- Browser chrome -->
+                    <div class="proj-browser">
+                        <div class="proj-browser-bar">
+                            <span class="pbb-dot"></span>
+                            <span class="pbb-dot"></span>
+                            <span class="pbb-dot"></span>
+                            <div class="pbb-url" id="projBrowserUrl">injoeagencia.com</div>
+                        </div>
+                        <div class="proj-browser-screen" id="projBrowserScreen">
+                            <!-- Preview images swap here -->
+                            <img id="projPreviewImg"
+                                 src="assets/injoe_agencia.png"
+                                 alt="Vista previa de Injoe Agencia"
+                                 class="proj-preview-img loading"
+                                 loading="eager">
+                            <div class="proj-preview-loader" id="projPreviewLoader">
+                                <div class="loader-ring"></div>
+                                <span>Cargando vista previa…</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Info strip below browser -->
+                    <div class="proj-info-strip">
+                        <div class="proj-info-text">
+                            <h3 id="projInfoName">Injoe Agencia</h3>
+                            <p id="projInfoDesc">Agencia de marketing y publicidad digital. Ecosistema web multi-marca desarrollado con código puro para rendimiento extremo y control absoluto de branding.</p>
+                        </div>
+                        <a id="projVisitBtn"
+                           href="https://injoeagencia.com/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn-visit">
+                            [ Visitar Sitio Web ] <span class="btn-visit-arrow">↗</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── MOBILE: Cards grid ───────────────────────────── -->
+            <div class="proj-mobile-grid">
+                <article class="proj-mobile-card" data-index="0">
+                    <div class="pmc-thumb">
+                        <img src="assets/injoe_agencia.png"
+                             alt="Injoe Agencia" loading="lazy">
+                    </div>
+                    <div class="pmc-info">
+                        <span class="pmc-cat">Marketing &amp; Advertising</span>
+                        <h3>Injoe Agencia</h3>
+                    </div>
+                    <button class="pmc-preview-btn" aria-label="Ver vista previa de Injoe Agencia">
+                        [ Ver Vista Previa ]
+                    </button>
+                </article>
+                <article class="proj-mobile-card" data-index="1">
+                    <div class="pmc-thumb">
+                        <img src="https://image.thum.io/get/width/600/crop/400/https://injoedental.com/"
+                             alt="Injoe Dental" loading="lazy">
+                    </div>
+                    <div class="pmc-info">
+                        <span class="pmc-cat">Dental Services</span>
+                        <h3>Injoe Dental</h3>
+                    </div>
+                    <button class="pmc-preview-btn" aria-label="Ver vista previa de Injoe Dental">
+                        [ Ver Vista Previa ]
+                    </button>
+                </article>
+                <article class="proj-mobile-card" data-index="2">
+                    <div class="pmc-thumb">
+                        <img src="https://image.thum.io/get/width/600/crop/400/https://injoe-fundacion.injoecenter.com/"
+                             alt="Injoe Fundación" loading="lazy">
+                    </div>
+                    <div class="pmc-info">
+                        <span class="pmc-cat">Social Impact Foundation</span>
+                        <h3>Injoe Fundación</h3>
+                    </div>
+                    <button class="pmc-preview-btn" aria-label="Ver vista previa de Injoe Fundación">
+                        [ Ver Vista Previa ]
+                    </button>
+                </article>
+                <article class="proj-mobile-card" data-index="3">
+                    <div class="pmc-thumb">
+                        <img src="https://image.thum.io/get/width/600/crop/400/https://injoestudio.com/"
+                             alt="Injoe Studio" loading="lazy">
+                    </div>
+                    <div class="pmc-info">
+                        <span class="pmc-cat">Creative Studio</span>
+                        <h3>Injoe Studio</h3>
+                    </div>
+                    <button class="pmc-preview-btn" aria-label="Ver vista previa de Injoe Studio">
+                        [ Ver Vista Previa ]
+                    </button>
+                </article>
+                <article class="proj-mobile-card" data-index="4">
+                    <div class="pmc-thumb">
+                        <img src="https://image.thum.io/get/width/600/crop/400/https://injoestore.com/"
+                             alt="Injoe Store" loading="lazy">
+                    </div>
+                    <div class="pmc-info">
+                        <span class="pmc-cat">E-Commerce</span>
+                        <h3>Injoe Store</h3>
+                    </div>
+                    <button class="pmc-preview-btn" aria-label="Ver vista previa de Injoe Store">
+                        [ Ver Vista Previa ]
+                    </button>
+                </article>
+            </div>
+
+        </section>
+
+        <!-- MODAL de proyecto (mobile tap) -->
+        <div class="proj-modal" id="projModal" role="dialog" aria-modal="true" aria-label="Vista previa del proyecto">
+            <div class="proj-modal-overlay" id="projModalOverlay"></div>
+            <div class="proj-modal-box">
+                <button class="proj-modal-close" id="projModalClose" aria-label="Cerrar">&times;</button>
+                <!-- Browser frame inside modal -->
+                <div class="proj-modal-browser">
+                    <div class="proj-browser-bar">
+                        <span class="pbb-dot"></span>
+                        <span class="pbb-dot"></span>
+                        <span class="pbb-dot"></span>
+                        <div class="pbb-url" id="projModalUrl">injoeagencia.com</div>
+                    </div>
+                    <div class="proj-modal-screen">
+                        <img id="projModalImg" src="" alt="" loading="lazy">
+                    </div>
+                </div>
+                <div class="proj-modal-info">
+                    <div>
+                        <span class="proj-modal-cat" id="projModalCat">Marketing &amp; Advertising</span>
+                        <h3 id="projModalName">Injoe Agencia</h3>
+                        <p id="projModalDesc">Agencia de marketing y publicidad digital.</p>
+                    </div>
+                    <a id="projModalVisit" href="#" target="_blank" rel="noopener noreferrer"
+                       class="btn-visit">
+                        [ Visitar Sitio Web ] <span class="btn-visit-arrow">↗</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- STACK TECNOLÓGICO -->
+        <section class="stack-section" id="stack">
+            <div class="section-header reveal" style="color: var(--primary);">
+                <div>
+                    <span class="section-number">02 / EXPERIENCIA</span>
+                    <h2 class="section-title">STACK TECNOLÓGICO</h2>
+                </div>
+                <div class="section-tagline" style="color: #666666;">
+                    Herramientas y tecnologías seleccionadas para construir software veloz y escalable.
+                </div>
+            </div>
+
+            <div class="stack-grid reveal">
+                
+                <!-- Categoría 1 -->
+                <div class="stack-card" id="stackFrontend">
+                    <div class="stack-num">01</div>
+                    <h3 class="stack-card-title">Frontend Comprobado</h3>
+                    <ul class="stack-list">
+                        <li>HTML5 Semántico</li>
+                        <li>CSS3 Moderno (Flexbox, Grid)</li>
+                        <li>Animaciones CSS Avanzadas</li>
+                        <li>Vanilla JavaScript & TypeScript</li>
+                    </ul>
+                </div>
+
+                <!-- Categoría 2 -->
+                <div class="stack-card" id="stackInfrastructure">
+                    <div class="stack-num">02</div>
+                    <h3 class="stack-card-title">Infraestructura y Servidores</h3>
+                    <ul class="stack-list">
+                        <li>hPanel de Hostinger</li>
+                        <li>cPanel Avanzado & SSL</li>
+                        <li>Gestión de DNS y Dominios (GoDaddy)</li>
+                        <li>Configuración del Servidor PHP</li>
+                    </ul>
+                </div>
+
+                <!-- Categoría 3 -->
+                <div class="stack-card" id="stackCms">
+                    <div class="stack-num">03</div>
+                    <h3 class="stack-card-title">CMS & Marketing</h3>
+                    <ul class="stack-list">
+                        <li>WordPress Avanzado</li>
+                        <li>Maquetación con Elementor Pro</li>
+                        <li>Formularios Dinámicos</li>
+                        <li>Integración con Mailchimp</li>
+                    </ul>
+                </div>
+
+                <!-- Categoría 4 -->
+                <div class="stack-card" id="stackMethodology">
+                    <div class="stack-num">04</div>
+                    <h3 class="stack-card-title">Metodologías</h3>
+                    <ul class="stack-list">
+                        <li>Automatización por IA</li>
+                        <li>Pair-Programming (Gemini, Claude)</li>
+                        <li>Optimización WPO Extrema</li>
+                        <li>Despliegues Limpios de Código</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- EXPERIENCIAS INTERACTIVAS (NUEVA SECCIÓN) -->
+        <section class="demos-section" id="experiencias">
+            <div class="section-header reveal" style="color: var(--primary); margin-bottom: 3rem;">
+                <div>
+                    <span class="section-number">02B / LO QUE ES POSIBLE</span>
+                    <h2 class="section-title">EXPERIENCIAS INTERACTIVAS</h2>
+                </div>
+                <div class="section-tagline" style="color: #666666;">
+                    Demostraciones reales de componentes premium que puedo integrar directamente en tu próximo sitio web.
+                </div>
+            </div>
+
+            <!-- Carousel Wrapper -->
+            <div class="demos-carousel-outer reveal">
+                <!-- Navigation Arrows -->
+                <button class="demo-nav-btn prev-btn" id="demoPrevBtn" aria-label="Anterior">&#8592;</button>
+                <button class="demo-nav-btn next-btn" id="demoNextBtn" aria-label="Siguiente">&#8594;</button>
+
+                <div class="demos-carousel-track" id="demosCarouselTrack">
+
+                    <!-- DEMO 01: Advanced Product Modal -->
+                    <div class="demo-slide">
+                        <div class="demo-card-header">
+                            <span class="demo-badge">E-COMMERCE</span>
+                            <h3>E-Commerce Modal</h3>
+                        </div>
+                        <div class="demo-content-box pd-demo">
+                            <div class="pd-gallery">
+                                <div class="pd-main-img-wrap">
+                                    <div class="pd-main-img" id="pdMainImg" style="background-color: #f7f7f7;">🕶️</div>
+                                </div>
+                                <div class="pd-thumbs">
+                                    <button class="pd-thumb active" data-img="🕶️" style="background-color: #f7f7f7;">🕶️</button>
+                                    <button class="pd-thumb" data-img="💼" style="background-color: #f7f7f7;">💼</button>
+                                    <button class="pd-thumb" data-img="⌚" style="background-color: #f7f7f7;">⌚</button>
+                                </div>
+                            </div>
+                            <div class="pd-details">
+                                <h4>Premium Accessories</h4>
+                                <p class="pd-price">$120 USD</p>
+                                <div class="pd-variants">
+                                    <span class="pd-variant active" style="background-color: #111;" data-color="Oscuro"></span>
+                                    <span class="pd-variant" style="background-color: #C5A059;" data-color="Dorado"></span>
+                                    <span class="pd-variant" style="background-color: #ddd;" data-color="Plata"></span>
+                                </div>
+                                <div class="pd-qty-selector">
+                                    <button id="pdQtyDec">-</button>
+                                    <span id="pdQtyVal">1</span>
+                                    <button id="pdQtyInc">+</button>
+                                </div>
+                                <button class="btn-demo-action" id="pdCartBtn">Añadir al Carrito</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DEMO 02: Social Media Preview Card -->
+                    <div class="demo-slide">
+                        <div class="demo-card-header">
+                            <span class="demo-badge">SOCIAL MEDIA</span>
+                            <h3>Social Profile Card</h3>
+                        </div>
+                        <div class="demo-content-box social-demo">
+                            <div class="social-header">
+                                <div class="social-avatar">HA</div>
+                                <div class="social-user-info">
+                                    <h4>Hiori Agency</h4>
+                                    <span>@hiori_urbano</span>
+                                </div>
+                                <button class="btn-follow" id="socialFollowBtn">Seguir</button>
+                            </div>
+                            <div class="social-stats">
+                                <div><strong>124</strong><span>Posts</span></div>
+                                <div><strong id="socialFollowers">14.8k</strong><span>Followers</span></div>
+                                <div><strong>289</strong><span>Siguiendo</span></div>
+                            </div>
+                            <div class="social-grid">
+                                <div class="sg-item">📱<div class="sg-overlay">❤️ 243</div></div>
+                                <div class="sg-item">🎨<div class="sg-overlay">❤️ 512</div></div>
+                                <div class="sg-item">💻<div class="sg-overlay">❤️ 402</div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DEMO 03: Interactive Pricing Modal -->
+                    <div class="demo-slide">
+                        <div class="demo-card-header">
+                            <span class="demo-badge">MARKETING</span>
+                            <h3>Tarifario Dinámico</h3>
+                        </div>
+                        <div class="demo-content-box pricing-demo">
+                            <div class="pricing-toggle-wrap">
+                                <span>Mensual</span>
+                                <label class="pricing-switch">
+                                    <input type="checkbox" id="pricingToggle">
+                                    <span class="slider-round"></span>
+                                </label>
+                                <span>Anual (Ahorra 20%)</span>
+                            </div>
+                            <div class="pricing-demo-card">
+                                <h4>Plan Negocio</h4>
+                                <div class="pricing-amount">
+                                    <span class="currency">$</span>
+                                    <span class="val" id="pricingVal">29</span>
+                                    <span class="period" id="pricingPeriod">/mes</span>
+                                </div>
+                                <ul class="pricing-features-list">
+                                    <li>✓ Soporte 24/7 Premium</li>
+                                    <li>✓ 10 Dominios Personalizados</li>
+                                    <li>✓ Certificado SSL Gratuito</li>
+                                </ul>
+                                <button class="btn-demo-action" style="margin-top: 1rem;">Comenzar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DEMO 04: Business Dashboard Preview -->
+                    <div class="demo-slide">
+                        <div class="demo-card-header">
+                            <span class="demo-badge">INFRAESTRUCTURA</span>
+                            <h3>Panel de Analítica</h3>
+                        </div>
+                        <div class="demo-content-box dashboard-demo">
+                            <div class="dash-summary">
+                                <div class="dash-stat">
+                                    <span>Ingresos</span>
+                                    <strong>$4,820</strong>
+                                </div>
+                                <div class="dash-stat">
+                                    <span>Conversiones</span>
+                                    <strong style="color: #27c93f;">+18.4%</strong>
+                                </div>
+                            </div>
+                            <div class="dash-chart">
+                                <div class="dash-bar" style="--height: 40%;" data-val="$1200"></div>
+                                <div class="dash-bar" style="--height: 75%;" data-val="$2400"></div>
+                                <div class="dash-bar" style="--height: 55%;" data-val="$1800"></div>
+                                <div class="dash-bar" style="--height: 90%;" data-val="$3100"></div>
+                                <div class="dash-bar" style="--height: 65%;" data-val="$2100"></div>
+                            </div>
+                            <div class="dash-footer">
+                                <span class="chart-tooltip" id="dashTooltip">Pasa el mouse sobre las barras</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DEMO 05: Booking Experience -->
+                    <div class="demo-slide">
+                        <div class="demo-card-header">
+                            <span class="demo-badge">INTEGRACIÓN</span>
+                            <h3>Agenda de Citas</h3>
+                        </div>
+                        <div class="demo-content-box booking-demo">
+                            <div class="booking-calendar">
+                                <div class="calendar-header">Junio 2026</div>
+                                <div class="calendar-days">
+                                    <button class="cal-day">15</button>
+                                    <button class="cal-day active">16</button>
+                                    <button class="cal-day">17</button>
+                                    <button class="cal-day">18</button>
+                                    <button class="cal-day">19</button>
+                                </div>
+                            </div>
+                            <div class="booking-slots">
+                                <button class="slot-btn">09:00 AM</button>
+                                <button class="slot-btn active">11:30 AM</button>
+                                <button class="slot-btn">03:00 PM</button>
+                            </div>
+                            <button class="btn-demo-action" id="bookingConfirmBtn" style="margin-top: 1rem;">Confirmar Cita</button>
+                        </div>
+                    </div>
+
+                    <!-- DEMO 06: Interactive Testimonial System -->
+                    <div class="demo-slide">
+                        <div class="demo-card-header">
+                            <span class="demo-badge">SOCIAL PROOF</span>
+                            <h3>Opiniones de Clientes</h3>
+                        </div>
+                        <div class="demo-content-box review-demo">
+                            <div class="review-carousel" id="reviewContainer">
+                                <div class="review-slide active" data-slide="0">
+                                    <div class="review-stars">★★★★★</div>
+                                    <p class="review-text">"La velocidad del sitio web aumentó drásticamente. Las conversiones subieron desde el primer día."</p>
+                                    <div class="review-author">
+                                        <strong>Carlos M.</strong>
+                                        <span>CEO, Dental Center</span>
+                                    </div>
+                                </div>
+                                <div class="review-slide" data-slide="1" style="display: none;">
+                                    <div class="review-stars">★★★★★</div>
+                                    <p class="review-text">"El diseño es ultra limpio e interactivo. Nuestros clientes valoran mucho la experiencia digital."</p>
+                                    <div class="review-author">
+                                        <strong>Sofía G.</strong>
+                                        <span>Directora, Injoe Studio</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="review-dots">
+                                <span class="review-dot active" data-index="0"></span>
+                                <span class="review-dot" data-index="1"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DEMO 07: Before & After Comparison -->
+                    <div class="demo-slide">
+                        <div class="demo-card-header">
+                            <span class="demo-badge">DISEÑO</span>
+                            <h3>Antes y Después</h3>
+                        </div>
+                        <div class="demo-content-box slider-demo">
+                            <div class="ba-slider" id="baSlider">
+                                <div class="ba-before">
+                                    <span class="ba-tag">ANTERIOR</span>
+                                </div>
+                                <div class="ba-after" id="baAfter">
+                                    <span class="ba-tag">REDISENO</span>
+                                </div>
+                                <div class="ba-handle" id="baHandle">
+                                    <div class="ba-handle-line"></div>
+                                    <div class="ba-handle-arrows">⇄</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DEMO 08: AI Assistant Preview -->
+                    <div class="demo-slide">
+                        <div class="demo-card-header">
+                            <span class="demo-badge">AI SYSTEMS</span>
+                            <h3>Asistente Inteligente</h3>
+                        </div>
+                        <div class="demo-content-box ai-demo">
+                            <div class="ai-chat-screen" id="aiChatScreen">
+                                <div class="ai-msg bot">Hola, ¿cómo puedo ayudarte hoy?</div>
+                            </div>
+                            <div class="ai-chat-prompts">
+                                <button class="ai-prompt-btn" data-msg="¿Cuál es tu tarifa?">¿Cuál es tu tarifa?</button>
+                                <button class="ai-prompt-btn" data-msg="¿Cómo iniciamos?">¿Cómo iniciamos?</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Progress Bar Indicator -->
+            <div class="demo-progress-container">
+                <div class="demo-progress-bar" id="demoProgressBar"></div>
+            </div>
+
+        </section>
+        
+        <!-- LO QUE BUSCA TU MARCA (Showroom interactivo) -->
+        <section class="solutions-section" id="soluciones">
+            <div class="section-header reveal" style="color: var(--primary);">
+                <div>
+                    <span class="section-number">03 / SHOWROOM</span>
+                    <h2 class="section-title">LO QUE BUSCA TU MARCA</h2>
+                </div>
+                <div class="section-tagline" style="color: #666666;">
+                    Inyecciones técnicas premium para integrar directamente en la arquitectura de tu sitio.
+                </div>
+            </div>
+
+            <div class="solutions-container reveal">
+                <!-- Navigation Tabs -->
+                <div class="solutions-tabs" role="tablist">
+                    <button class="tab-btn active" role="tab" aria-selected="true" data-tab="ia-interactivity" id="tab1">01 / ANIMACIONES IA</button>
+                    <button class="tab-btn" role="tab" aria-selected="false" data-tab="custom-ui" id="tab2">02 / COMPONENTES EXCLUSIVOS</button>
+                    <button class="tab-btn" role="tab" aria-selected="false" data-tab="security-infra" id="tab3">03 / BLINDAJE & INFRAESTRUCTURA</button>
+                </div>
+
+                <!-- Tabs Content Wrapper -->
+                <div class="solutions-content-wrapper">
+                    <!-- Tab 1 -->
+                    <div class="tab-content active" id="ia-interactivity" role="tabpanel" aria-labelledby="tab1">
+                        <h3 class="solution-content-title">Animaciones Avanzadas con IA</h3>
+                        <p class="solution-content-text">
+                            Implementación de componentes web interactivos, diseños dinámicos y recursos visuales generados por herramientas especializadas de IA. Estas integraciones aumentan de forma dramática el tiempo de retención de los usuarios en tus páginas de aterrizaje, reduciendo el rebote.
+                        </p>
+                        <div class="solution-tech-tag">[ Animaciones Avanzadas • Optimización de Retención • Recursos IA ]</div>
+                    </div>
+
+                    <!-- Tab 2 -->
+                    <div class="tab-content" id="custom-ui" role="tabpanel" aria-labelledby="tab2" style="display: none;">
+                        <h3 class="solution-content-title">Componentes UI Exclusivos</h3>
+                        <p class="solution-content-text">
+                            Inyección elegante de ventanas modales emergentes con líneas finas y estilo editorial para captación limpia de leads, efectos fluidos de revelados de página continuos (`page-reveals`) y cambios de diseño dinámicos (`layout shifts`) que elevan el valor percibido.
+                        </p>
+                        <div class="solution-tech-tag">[ Modales de Línea Fina • Flujos Continuos • UI Premium ]</div>
+                    </div>
+
+                    <!-- Tab 3 -->
+                    <div class="tab-content" id="security-infra" role="tabpanel" aria-labelledby="tab3" style="display: none;">
+                        <h3 class="solution-content-title">Blindaje e Infraestructura</h3>
+                        <p class="solution-content-text">
+                            Configuración profesional de módulos de envío seguro utilizando la verificación invisible de Google reCAPTCHA v3. Optimización en el servidor de las variables multiPHP (modificación de php.ini como memory_limit y upload_max_filesize a 64MB+) para cargas masivas seguras.
+                        </p>
+                        <div class="solution-tech-tag">[ Google reCAPTCHA v3 • php.ini Optimizado • Seguridad Avanzada ]</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TARIFAS Y COMPROMISO (3 Columnas) -->
+        <section class="pricing-section" id="tarifas">
+            <div class="section-header reveal" style="color: var(--primary);">
+                <div>
+                    <span class="section-number">04 / INVERSIÓN</span>
+                    <h2 class="section-title">TARIFAS Y COMPROMISO</h2>
+                </div>
+                <div class="section-tagline" style="color: #666666;">
+                    Paquetes comerciales adaptados a la realidad y compromiso de entrega de la marca.
+                </div>
+            </div>
+
+            <div class="pricing-grid reveal">
+                <!-- Tarjeta 1 (Plan Básico) -->
+                <div class="pricing-card" id="pricingBasic">
+                    <div>
+                        <h3 class="pricing-card-title">Plan Básico</h3>
+                        <p class="pricing-card-desc">
+                            Sitio web corporativo completo (4 páginas) con interacciones fluidas controladas por JS nativo, TypeScript y micro-animaciones personalizadas.
+                        </p>
+                        <div class="pricing-timeline">
+                            <strong>Plazo:</strong> 2 a 3 días hábiles *<br>
+                            <span class="timeline-detail">* Requiere entrega completa de materiales, copys y gráficos por la marca. Incluye fase previa de testeos UX.</span>
+                        </div>
+                    </div>
+                    <div class="pricing-footer">
+                        <span class="pricing-price">$170 USD <small>(Sin Hosting)</small></span>
+                        <span class="pricing-price-alt">$220 USD <small>(Con Hosting/Dominio)</small></span>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2 (Plan Momento - Gold highlight/Sleek border) -->
+                <div class="pricing-card premium-card" id="pricingMomento">
+                    <div>
+                        <h3 class="pricing-card-title" style="color: var(--accent);">Plan Momento</h3>
+                        <p class="pricing-card-desc">
+                            Landing Page de alta conversión + Estrategia de publicación rápida en redes sociales optimizada para lanzamientos veloces.
+                        </p>
+                        <div class="pricing-timeline">
+                            <strong>Plazo:</strong> 2 días hábiles *<br>
+                            <span class="timeline-detail">* Sujeto a entrega de recursos de marca. Incluye auditoría del flujo de conversión de leads.</span>
+                        </div>
+                    </div>
+                    <div class="pricing-footer">
+                        <span class="pricing-price" style="color: var(--accent);">$200 USD <small style="color: #888;">Todo Incluido</small></span>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 3 (Plan Completo) -->
+                <div class="pricing-card" id="pricingComplete">
+                    <div>
+                        <h3 class="pricing-card-title">Plan Completo</h3>
+                        <p class="pricing-card-desc">
+                            Sitio Web robusto de alta gama (4 a 8 páginas estructurales) + Campaña publicitaria por redes sociales con alcance geolocalizado en la ciudad (+ $50 USD adicionales opcionales).
+                        </p>
+                        <div class="pricing-timeline">
+                            <strong>Plazo:</strong> 3 a 5 días hábiles *<br>
+                            <span class="timeline-detail">* Con material completo del cliente. Incluye suite de pruebas, optimización de velocidad y despliegue técnico.</span>
+                        </div>
+                    </div>
+                    <div class="pricing-footer">
+                        <span class="pricing-price">$280 USD <small>(Sin Hosting)</small></span>
+                        <span class="pricing-price-alt">$340 USD <small>(Con Hosting/Dominio)</small></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROPUESTA DE VALOR & CONTACTO -->
+        <section class="value-section" id="propuesta">
+            <div class="reveal">
+                <blockquote class="value-quote">
+                    "No solo escribo código; diseño <span>herramientas de negocio</span> con la precisión técnica de un desarrollador y la sensibilidad estética de un diseñador visual."
+                </blockquote>
+                <button class="btn-gold btn-open-modal" id="startPlanBtn">[ Iniciar Mi Plan ]</button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                HIORI<span>.</span>
+            </div>
+            <div class="footer-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#stack">Stack</a>
+                <a href="#soluciones">Soluciones</a>
+                <a href="#tarifas">Tarifas</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Hiori Urbano. Todos los derechos reservados.</p>
+            <p>Diseñado con Rigor Editorial & Código Puro.</p>
+        </div>
+    </footer>
+
+    <!-- MODAL DE CONTACTO ASIMÉTRICO (Intake Form / WhatsApp Checkout) -->
+    <div class="modal" id="contactModal" role="dialog" aria-modal="true">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <span class="close-modal" id="closeModalBtn" aria-label="Cerrar modal">&times;</span>
+            
+            <!-- Left Info Panel -->
+            <div class="modal-info">
+                <div>
+                    <h2 class="modal-info-title">HIORI<span>.</span></h2>
+                    <p class="modal-info-text">
+                        Comienza tu transición hacia un ecosistema web eficiente. Completa los detalles de tu requerimiento y nuestro motor generará una solicitud directa a WhatsApp Checkout para agendar una consultoría técnica con Hiori Urbano.
+                    </p>
+                </div>
+                <div class="modal-info-footer">
+                    [ HIORI URBANO STUDIO ]
+                </div>
+            </div>
+            
+            <!-- Right Form Panel -->
+            <div class="modal-form-wrapper">
+                <form class="intake-form" id="intakeForm">
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="clientName">Nombre / Marca *</label>
+                            <input type="text" id="clientName" required placeholder="Tu nombre o empresa">
+                        </div>
+                        <div class="form-group">
+                            <label for="clientCompany">Empresa / Web actual</label>
+                            <input type="text" id="clientCompany" placeholder="www.tuweb.com">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="clientService">Plan Requerido *</label>
+                            <select id="clientService" required>
+                                <option value="Plan Básico (Sitio Web Corporativo)">Plan Básico (Sitio Web Corporativo)</option>
+                                <option value="Plan Momento (Landing Page + Redes)">Plan Momento (Landing Page + Redes)</option>
+                                <option value="Plan Completo (Sitio Web Alta Gama + Publicidad)">Plan Completo (Sitio Web Alta Gama + Publicidad)</option>
+                                <option value="Proyecto Personalizado / Consultoría">Proyecto Personalizado / Consultoría</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="clientBudget">Presupuesto Estimado *</label>
+                            <select id="clientBudget" required>
+                                <option value="Menos de $200 USD">Menos de $200 USD</option>
+                                <option value="Menos de $300 USD">Menos de $300 USD</option>
+                                <option value="Menos de $400 USD">Menos de $400 USD</option>
+                                <option value="Proyecto Personalizado / Más de $400 USD">Proyecto Personalizado / Más de $400 USD</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="clientLang">Idioma de Preferencia *</label>
+                        <select id="clientLang" required>
+                            <option value="es" selected>Español (Spanish)</option>
+                            <option value="en">Inglés (English)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="clientDetails">Detalles del Desafío Técnico</label>
+                        <textarea id="clientDetails" placeholder="Cuéntame sobre las necesidades de velocidad, migración o infraestructura de tu negocio..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="form-submit-btn" id="submitFormBtn">[ Iniciar Mi Plan ]</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts de Control -->
+    <script src="app.js"></script>
+</body>
+</html>
